@@ -1,0 +1,902 @@
+[
+  {
+    "question_id": 0,
+    "question": "What was the name of the company that was created by the merger of Agricore and United Grain Growers?",
+    "ground_truth": "It was created on November 1, 2001 by the merger of Agricore and United Grain Growers.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Agricore_United"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 1,
+    "question": "What company was the target of takeover bids from two other rival grain handlers?",
+    "ground_truth": "Takeover In November 2006, the company became the target of takeover bids from two other rival grain handlers: the Saskatchewan Wheat Pool (\"SaskPool\", \"SWP\") of Regina, Saskatchewan and Winnipeg based James Richardson International (\"JRI\").",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Agricore_United"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 2,
+    "question": "What company was rebranded to be known as Viterra?",
+    "ground_truth": "On August 30, 2007, the company formerly known as Agricore United ceased to exist and Saskatchewan Wheat Pool was rebranded to be known as Viterra.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Agricore_United"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 3,
+    "question": "What was the name of the monastery that was founded by Saint Teresa of Jesus?",
+    "ground_truth": "It was the first monastery founded by Saint Teresa of Jesus, who had the support of such important figures as the Bishop of \u00c1vila, Alvaro Hurtado de Mendoza, who was later buried there.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Convento_de_San_Jos%C3%A9_(%C3%81vila)"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 4,
+    "question": "What year did the NCAA adopt its drug testing program?",
+    "ground_truth": "The NCAA adopted its drug testing program in 1986, the year after the executive committee formed the Special NCAA Committee on Drug Testing.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/NCAA_drug_testing"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 5,
+    "question": "What team did Evgeni Malkin join in the NHL?",
+    "ground_truth": "Evgeni Malkin, the second overall pick in the 2004 NHL entry draft, came to the United States from Russia prior to the season and joined the team.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/2006%E2%80%9307_Pittsburgh_Penguins_season"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 6,
+    "question": "What was the name of the health service that was engulfed in crisis before this could happen?",
+    "ground_truth": "The scheme was engulfed in crisis before this could happen.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Mother_and_Child_Scheme"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 7,
+    "question": "What was the name of the government that published the White Paper in 1947?",
+    "ground_truth": "The Fianna F\u00e1il government published much delayed White Paper in 1947.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Mother_and_Child_Scheme"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 8,
+    "question": "Who was the opposition of the Mother and Child Scheme?",
+    "ground_truth": "Though some clergy might have been privately sympathetic to Browne and wished to reach an accommodation, what was viewed as Browne' tactless handling of the Catholic Church forced the moderates into silence, allowing the anti Mother and Child Scheme members of the hierarchy under McQuaid to set the agenda.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Mother_and_Child_Scheme"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 9,
+    "question": "What was the name of the Catholic social teaching that Browne was opposed to?",
+    "ground_truth": "Furthermore, the Hierarchy has informed the Government that they must regard the mother and child scheme proposed by me as opposed to Catholic social teaching.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Mother_and_Child_Scheme"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 10,
+    "question": "What was the result of the government's decision to adopt the mother and child scheme?",
+    "ground_truth": "Furthermore, the Hierarchy has informed the Government that they must regard the mother and child scheme proposed by me as opposed to Catholic social teaching.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Mother_and_Child_Scheme"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 11,
+    "question": "What was the name of the war that Gideon Scheepers was a part of?",
+    "ground_truth": "Gideon Scheepers (4 April 1878 \u2013 18 January 1902) was Boer military leader, scout and heliographer during the Anglo Boer War (also known as the South African war).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Gideon_Scheepers"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 12,
+    "question": "What club did Caetano play for in Primeira Liga?",
+    "ground_truth": "He began his career with Pa\u00e7os de Ferreira, playing 101 Primeira Liga games for that club and Gil Vicente.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Rui_Caetano"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 13,
+    "question": "Who was the victim of the war crimes prosecution?",
+    "ground_truth": "The 1902 court martial of Breaker Morant was war crimes prosecution that brought to trial six officers \u2013 Lieutenants Harry \"Breaker\" Morant, Peter Handcock, George Witton, Henry Picton, Captain Alfred Taylor and Major Robert Lenehan \u2013 of the Bushveldt Carbineers (BVC), an irregular regiment of mounted rifles during the Second Boer War.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 14,
+    "question": "Who ambushed the Bushveldt Carbineers?",
+    "ground_truth": "Capture On the night of 6 August 1901, Floris Visser was wounded in his ankle during an ambush of his Boer Commandos by patrol of the Bushveldt Carbineers, an irregular unit of the British Army, led by Captain Percy Frederick Hunt.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 15,
+    "question": "Who was captured by the Boers?",
+    "ground_truth": "On the evening on which Visser was captured acted in that capacity.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 16,
+    "question": "Who was the New Zealander who was captured by the Boers?",
+    "ground_truth": "Trooper Botha continued, \"In the morning similar questions were again asked of him by Lieutenant Morant who again promised to spare his life if he answered truthfully.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 17,
+    "question": "Who was the first to suffer?",
+    "ground_truth": "It' unfortunate that he should be the first to suffer.'",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 18,
+    "question": "What was the name of the person who wrote the letter?",
+    "ground_truth": "The letter On 4 October 1901, letter signed by 15 members of the Bushveldt Carbineers (BVC) garrison at Fort Edward was secretly dispatched to Colonel .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 19,
+    "question": "Who was the BVC patrol led by?",
+    "ground_truth": "Visser had been captured two days before his death by BVC patrol led by Lieut.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 20,
+    "question": "Who was killed in the shooting of Roelf van Staden and his sons?",
+    "ground_truth": "The shooting of Roelf van Staden and his sons Roelf, 16, and Christiaan, 12, near Fort Edward on 7 September 1901.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 21,
+    "question": "Who was arrested after returning from leave in Pretoria?",
+    "ground_truth": "Morant was arrested after returning from leave in Pretoria, where he had gone to settle the affairs of his deceased friend Hunt.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 22,
+    "question": "What was the name of the case that was dubbed \"The Six Boers Case\"?",
+    "ground_truth": "In relation to what was incorrectly dubbed \"The Eight Boers Case\", Morant, Handcock, and Witton were charged with \"While on active service committing the offence of murder\".In relation to the slaying of Heese; Morant and Handcock were charged with \"While on active service committing the offence of murder\".",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 23,
+    "question": "Who was charged with \"While on active service committing the offence of murder\"?",
+    "ground_truth": "In relation to what became known as \"The Three Boers Case\", Morant and Handcock were charged with \"While on active service committing the offence of murder\".",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 24,
+    "question": "Who was the first to represent all six defendants?",
+    "ground_truth": "The night before, however, he agreed to represent all six defendants.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 25,
+    "question": "Who was in charge of the firing party that executed Visser?",
+    "ground_truth": "Robinson further revealed that, prior to Captain Hunt' death at Duivelskloof, \"Morant had previously been considerate to prisoners\", but that afterwards, \"He was in charge of the firing party that executed Visser.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 26,
+    "question": "Who was the first witness to the trial?",
+    "ground_truth": "Botha \u2013 who \"corroborated the previous witness, and said that he was one of the firing party who carried out the sentence on Visser, who was carried down to river and shot.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 27,
+    "question": "Who was the President of the Court?",
+    "ground_truth": "Witton alleges that the President of the Court then asked Lieut.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 28,
+    "question": "Who was the judge who argued against the question?",
+    "ground_truth": "Morant \"whether he knew who gave the orders, but the Judge Advocate protested against the question, and was upheld by the Court after consultation.\"",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 29,
+    "question": "Who was the first to be convicted of murder?",
+    "ground_truth": "Morant' arrest, Morant further alleged that the Colonel had known of the \"court martial\" and execution of Visser, as an honest report was mailed to the Colonel within fortnight of Visser' death.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 30,
+    "question": "Who was the Dutch Reformed Church deacon?",
+    "ground_truth": "Other sources allege that the same man was Dutch Reformed Church deacon and member of the Zoutpansberg Commando named .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 31,
+    "question": "What was the name of the court that ad hoc tribunal of the Holy Roman Empire in 1474 was put on trial for?",
+    "ground_truth": "Trial of Peter von Hagenbach The trial of Peter von Hagenbach by an ad hoc tribunal of the Holy Roman Empire in 1474 was the first \"international\" recognition of commanders' obligations to act lawfully.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 32,
+    "question": "Who was executed by beheading at Breisgach?",
+    "ground_truth": "Peter von Hagenbach was found guilty of war crimes and executed by beheading at Breisgach on 4 May 1474.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 33,
+    "question": "Who was the first to be prosecuted for war crimes?",
+    "ground_truth": "Ottoman military tribunals As Turkish war crimes had been far more systematic and heinous than anything done by the Kaiser' Germany, the effort to prosecute Ottoman war criminals was taken up by the Paris Peace Conference (1919) and ultimately included in the Treaty of S\u00e8vres (1920) with the Ottoman Empire.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 34,
+    "question": "What was the first trial of war criminals?",
+    "ground_truth": "The initial prosecution of war criminals was established between 1919 and 1920 by the Turkish Committee of Union and Progress which charged and tried several former leaders and officials for subversion of the constitution, war profiteering, and what is now called genocide against both Pontic Greeks and Armenians.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 35,
+    "question": "Who was sentenced to death and executed by firing squad at Aversa on 1 December 1945?",
+    "ground_truth": "He was sentenced to death and executed by firing squad at Aversa on 1 December 1945.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 36,
+    "question": "Who was sentenced to death and executed by firing squad?",
+    "ground_truth": "He was sentenced to death and executed by firing squad at Aversa on 1 December 1945.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 37,
+    "question": "Who was the first to be tried by the British military during World War?",
+    "ground_truth": "The Australian government insisted that none of its troops would be tried by the British military during World War .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Court-martial_of_Breaker_Morant"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 38,
+    "question": "What was the name of the university that he founded in 1975?",
+    "ground_truth": "In 1975, Bernstein was appointed Professor of Music and head of the conducting program at the University of Colorado.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Giora_Bernstein"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 39,
+    "question": "What was the name of the school board team that was led by Ken Denike and Sophia Woo?",
+    "ground_truth": "Coalition Vancouver' school board team was led by Ken Denike and Sophia Woo, both of whom had served as elected school board trustees.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Coalition_Vancouver"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 40,
+    "question": "What is the natural logarithm of number?",
+    "ground_truth": "The natural logarithm of number is its logarithm to the base of the mathematical constant , which is an irrational and transcendental number approximately equal to 2.718281828459.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 41,
+    "question": "What is the common logarithm of ?",
+    "ground_truth": "An early mention of the natural logarithm was by Nicholas Mercator in his work Logarithmotechnia, published in 1668, although the mathematics teacher John Speidell had already compiled table of what in fact were effectively natural logarithms in 1619.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 42,
+    "question": "What is the common logarithm?",
+    "ground_truth": "In some other contexts such as chemistry, however, log can be used to denote the common (base 10) logarithm.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 43,
+    "question": "What is the natural logarithm?",
+    "ground_truth": "Definitions The natural logarithm can be defined in several equivalent ways.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 44,
+    "question": "What is the most general definition of ln ?",
+    "ground_truth": "Inverse of exponential The most general definition is as the inverse function of , so that ln \u2061 ( ) .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 45,
+    "question": "What is the natural logarithm of positive, real number?",
+    "ground_truth": "Integral definition The natural logarithm of positive, real number may be defined as the area under the graph of the hyperbola with equation 1 between 1 and .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 46,
+    "question": "What is the natural logarithm defined as?",
+    "ground_truth": "If the natural logarithm is defined as the integral ln \u2061 1 1 , 1 \\,dt, then the derivative immediately follows from the first part of the fundamental theorem of calculus.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 47,
+    "question": "What is the logarithm of infinity?",
+    "ground_truth": "Leonhard Euler, disregarding \u2212 1 , nevertheless applied this series to \u2212 1 to show that the harmonic series equals the natural logarithm of 1 1 \u2212 1 1 1 ; that is, the logarithm of infinity.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 48,
+    "question": "What is the natural logarithm of 10?",
+    "ground_truth": "Natural logarithm of 10 The natural logarithm of 10, approximately equal to 2.30258509, plays role for example in the computation of natural logarithms of numbers represented in scientific notation, as mantissa multiplied by power of 10: ln \u2061 ( \u22c5 10 ) ln \u2061 ln \u2061 10.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 49,
+    "question": "How can you calculate the logarithms of numbers with very large or very small magnitude?",
+    "ground_truth": "This means that one can effectively calculate the logarithms of numbers with very large or very small magnitude using the logarithms of relatively small set of decimals in the range [1, 10).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 50,
+    "question": "What is the term for a natural logarithm plus 1 function?",
+    "ground_truth": "Based on proposal by William Kahan and first implemented in the Hewlett Packard HP 41C calculator in 1979 (referred to under \"LN1\" in the display, only), some calculators, operating systems (for example Berkeley UNIX 4.3BSD), computer algebra systems and programming languages (for example C99) provide special natural logarithm plus 1 function, alternatively named LNP1, or log1p to give more accurate results for logarithms close to zero by passing arguments , also close to zero, to function log1p( ), which returns the value ln(1 ), instead of passing value close to 1 to function returning ln( ).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 51,
+    "question": "What is the IEEE 754 2008 standard for?",
+    "ground_truth": "In addition to base , the IEEE 754 2008 standard defines similar logarithmic functions near 1 for binary and decimal logarithms: log2(1 ) and log10(1 ).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 52,
+    "question": "What is the computational complexity of computing the natural logarithm using the arithmetic geometric mean?",
+    "ground_truth": "Computational complexity The computational complexity of computing the natural logarithm using the arithmetic geometric mean (for both of the above methods) is ( ( ) ln \u2061 ) ( ( ) ) .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 53,
+    "question": "What is the computational complexity of computing the natural logarithm?",
+    "ground_truth": "Computational complexity The computational complexity of computing the natural logarithm using the arithmetic geometric mean (for both of the above methods) is ( ( ) ln \u2061 ) ( ( ) ) .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Natural_logarithm"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 54,
+    "question": "What award did Modris Eksteins win in 2013?",
+    "ground_truth": "Modris Eksteins (Latvian: Modris Ek\u0161teins; born December 13, 1943) is Latvian Canadian historian with special interest in German history and modern culture.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Modris_Eksteins"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 55,
+    "question": "What is the difference between the two orbital nodes of the Moon?",
+    "ground_truth": "lunar node is either of the two orbital nodes of the Moon; that is, the two points at which the orbit of the Moon intersects the ecliptic.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 56,
+    "question": "What is the difference between lunar eclipse and solar eclipse?",
+    "ground_truth": "Obviously, the effect of these seasons is minor compared to the difference between lunar night and lunar day.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 57,
+    "question": "What is the name of the celestial body that is the cause of solar and lunar eclipses?",
+    "ground_truth": "In medieval Arabic texts, alongside the seven classical planets, it was believed that an eighth pseudo planet was the cause of solar and lunar eclipses, termed al Tinn\u012bn (the Dragon) or al Jawzahr (from Classical Persian Gawzahr).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 58,
+    "question": "What is the name of the king of meteors?",
+    "ground_truth": "R\u0101hu (Sanskrit: \u0930\u093e\u0939\u0941, ) is one of the nine major celestial bodies (navagraha) in Hindu texts and the king of meteors.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 59,
+    "question": "What is the term for the angle between the Moon' orbit and Earth' equator reaches maximum?",
+    "ground_truth": "Extremes Inclination extremes Every 18.6 years, the angle between the Moon' orbit and Earth' equator reaches maximum of 28\u00b036\u2032, the sum of Earth' equatorial tilt (23\u00b027\u2032) and the Moon' orbital inclination (5\u00b009\u2032) to the ecliptic.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 60,
+    "question": "What is the difference between Gemini and Gemini?",
+    "ground_truth": "When the Moon is in Gemini it will be above the horizon at the North Pole, and when it is in Sagittarius it will be up at the South Pole.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Lunar_node"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 61,
+    "question": "What is the name of the command that allows an operating system to inform storage medium which blocks of data are no longer considered to be \"in use\" and therefore can be erased internally?",
+    "ground_truth": "trim command (known as TRIM in the ATA command set, and UNMAP in the SCSI command set) allows an operating system to inform storage medium which blocks of data are no longer considered to be \"in use\" and therefore can be erased internally.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 62,
+    "question": "What is the TRIM command?",
+    "ground_truth": "After the TRIM command is issued and garbage collection has taken place, recovery of deleted or corrupted data can be difficult or impossible, depending on the drive' firmware implementation of the command.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 63,
+    "question": "What is the name of the application that supports TRIM?",
+    "ground_truth": "Linux TRIM is available with RAID volumes in post January 2011 releases of the Linux kernel' dmraid, which implements BIOS assisted \"fake hardware RAID\" support, and which now passes through any TRIM requests from the filesystem that sits on the RAID array.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 64,
+    "question": "What is the name of the software that uses TRIM to store data on RAID volumes?",
+    "ground_truth": "Firmware based RAID For short time in March 2010, users were led to believe that the Intel Rapid Storage Technology (RST) 9.6 (and later) drivers in Windows 7 supported TRIM on RAID volumes, but Intel later clarified that TRIM was supported for the BIOS settings of AHCI mode and RAID mode, but not if the drive was part of RAID volume.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 65,
+    "question": "What is the name of the command that is implemented under the DATA SET MANAGEMENT command?",
+    "ground_truth": "TRIM is implemented under the DATA SET MANAGEMENT command (opcode 06h) of the draft ACS 2 specification.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 66,
+    "question": "What is the maximum number of 512 byte blocks per DATA SET MANAGEMENT command that drive can support?",
+    "ground_truth": "There is additional information in SATA Word 105 that describes the Maximum number of 512 byte blocks per DATA SET MANAGEMENT command that drive can support.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 67,
+    "question": "What is the original version of the TRIM command?",
+    "ground_truth": "The original version of the TRIM command has been defined as non queued command by the T13 subcommittee, and consequently can incur massive execution penalty if used carelessly, .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 68,
+    "question": "What is the name of the only OS with queued trim support?",
+    "ground_truth": "The data corruption has been confirmed on the Linux operating system (the only OS with queued trim support as of 1 July 2015).",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Trim_(computing)"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 69,
+    "question": "What is the main component of Earth tide?",
+    "ground_truth": "Earth tide (also known as solid Earth tide, crustal tide, body tide, bodily tide or land tide) is the displacement of the solid earth' surface caused by the gravity of the Moon and Sun.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Earth_tide"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 70,
+    "question": "What is the maximum height of the Earth's tidal range?",
+    "ground_truth": "At first and third quarter phases of the moon, lunar and solar tides are perpendicular, and the tidal range is at minimum.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Earth_tide"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 71,
+    "question": "What is the name of the museum that was founded in 1987?",
+    "ground_truth": "History The Museum was founded in 1987 by Ivan .",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Museum_of_the_History_and_Ethnography_of_the_Greeks_of_the_Azov_Region"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 72,
+    "question": "What is the name of the book that the book girl series centers around?",
+    "ground_truth": "Plot The Book Girl series centers around Konoha Inoue, one of two members of his high school' literature club, which he joined shortly after entering school, though the story begins when Konoha is already in his second year.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 73,
+    "question": "What is the name of the series of light novels that Mizuki Nomura wrote?",
+    "ground_truth": "Media Light novels and books The Book Girl series of light novels are written by Mizuki Nomura, with illustrations by Miho Takeoka.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 74,
+    "question": "What was the first book published by Enterbrain?",
+    "ground_truth": "127 page art book titled Book Girl' Art Gallery (\"\u6587\u5b66\u5c11\u5973\"\u306e\u8ffd\u60f3\u753b\u5eca(\u30ac\u30ec\u30ea\u30a2\u30fb\u30c7\u30fb\u30a2\u30fc\u30eb), Bungaku Sh\u014djo no Tsuis\u014d Gar\u014d (Galerie 'art)) was published on December 15, 2008, by Enterbrain.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 75,
+    "question": "What are the four manga adaptations of Book Girl?",
+    "ground_truth": "Manga Four manga adaptations of Book Girl were created.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 76,
+    "question": "Who is the author of Baka to Test to Shkanj?",
+    "ground_truth": "Nomura collaborated with Kenji Inoue (the author of Baka to Test to Sh\u014dkanj\u016b) and Takaaki Kaima (the author of Gakk\u014d no Kaidan) to produce three stories in Collaboration Anthology 2: Book Girl Ascends the Stairway of the Gargoyles and Idiots (\u30b3\u30e9\u30dc\u30a2\u30f3\u30bd\u30ed\u30b8\u30fc2 \"\u6587\u5b66\u5c11\u5973\"\u306f\u30ac\u30fc\u30b4\u30a4\u30eb\u3068\u30d0\u30ab\u306e\u968e\u6bb5\u3092\u6607\u308b, Corabo Ansoroj\u012b 2 Bungaku Sh\u014djo wa G\u0101goiru to Baka no Kaidan Noboru) published by Enterbrain on October 30, 2008.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 77,
+    "question": "What manga was published between January 2011 and September 2013?",
+    "ground_truth": "K\u014dsaka began another manga titled Book Girl and the Famished Spirit (\"\u6587\u5b66\u5c11\u5973\"\u3068\u98e2\u3048\u6e07\u304f\u5e7d\u970a, Bungaku Sh\u014djo to Uekawaku G\u014dsuto) serialized in Gangan Joker between the January 2011 and September 2013 issues.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 78,
+    "question": "What two volume adaptation of the first light novel was released in 2009?",
+    "ground_truth": "The two volume adaptation of the first light novel Book Girl and the Suicidal Mime were released on October 21 and November 25, 2009.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 79,
+    "question": "What year was the film released to Blu ray Disc DVD?",
+    "ground_truth": "The film was released to Blu ray Disc DVD on August 27, 2010, by Pony Canyon.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 80,
+    "question": "What is the name of the album that was released at Comiket 76 on August 14, 2009?",
+    "ground_truth": "Music An image song album titled Bungaku Sh\u014djo to Yumeutsutsu no Melody (\"\u6587\u5b66\u5c11\u5973\"\u3068\u5922\u73fe\u306e\u65cb\u5f8b, Book Girl and the Half Asleep Melody) was released at Comiket 76 on August 14, 2009, with songs by Annabel, CooRie, Eufonius, Masumi It\u014d, Kokia, and Kukui.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 81,
+    "question": "What is the name of the song that was released on the album Yumemiru Shjo no Prelude?",
+    "ground_truth": "The \"Prelude to the Dream Girl\" OVA' ending theme is \"Koto no Ha\" (\u8a00\u306e\u8449, Words) by Kokia; the song was released on the album Yumemiru Sh\u014djo no Prelude on July 7, 2010.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 82,
+    "question": "What is the opening theme song for the three OVA shorts?",
+    "ground_truth": "The opening theme song for the three OVA shorts is \"Mus\u014d Garden\" (\u5922\u60f3\u5ead\u5712, Mus\u014d G\u0101den; Garden of Dreams) by CooRie; the single was released on July 7, 2010.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Book_Girl"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 83,
+    "question": "What was the name of the party that won the majority of Acadian seats?",
+    "ground_truth": "Lord' PCs also won the majority of Acadian seats, something the party had struggled to do in the past.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/1999_New_Brunswick_general_election"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 84,
+    "question": "Who was the IBF cruiserweight champion in 2003?",
+    "ground_truth": "Vassiliy Jirov vs. James Toney was professional boxing match contested on April 26, 2003, for the IBF cruiserweight title.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Vassiliy_Jirov_vs._James_Toney"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 85,
+    "question": "Who was the new light heavyweight champion?",
+    "ground_truth": "When the scorecards were read all three judges scored the bout 120\u2013106 shutout for Tarver, making his the new unified light heavyweight champion.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Vassiliy_Jirov_vs._James_Toney"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 86,
+    "question": "What was the name of the university McDowell attended?",
+    "ground_truth": "Following his expulsion from the University of Mississippi, McDowell studied at Texas Southern University, where he earned his Juris Doctor.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 87,
+    "question": "What was the name of the school McDowell attended?",
+    "ground_truth": "He attended Drew Public Schools, where he was class president, leader of the debate team, and editor of the student newspaper.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 88,
+    "question": "Who was the chancellor of the University of Mississippi?",
+    "ground_truth": "In April 1963, the chancellor of the University of Mississippi ordered the law school to send any applications they had received from African Americans to the Mississippi Institutions of Higher Learning board of trustees for review.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 89,
+    "question": "Who argued that McDowell' presence at the university would be harmful?",
+    "ground_truth": "Clark also argued that McDowell' presence at the university would be harmful and criticized both McDowell and Meredith for engaging in publicity stunt in attempting to gain admittance to the university.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 90,
+    "question": "Who was the only African American at the university?",
+    "ground_truth": "On August 18, Meredith graduated, leaving McDowell as the only African American at the university.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 91,
+    "question": "What was the maximum penalty for McDowell's arrest?",
+    "ground_truth": "McDowell went to class, but after leaving, the sheriff for Lafayette County, Mississippi, was present to arrest him for unlawful possession of firearm.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 92,
+    "question": "Who was the first African American student to reapply to the law school?",
+    "ground_truth": "Efforts to reenroll In late October 1963, Jet reported that McDowell was planning to reapply to the law school for the next semester.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 93,
+    "question": "What was McDowell's private practice in 1975?",
+    "ground_truth": "He began his private practice in 1975, representing several clients in cases pertaining to civil rights.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Cleve_McDowell"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 94,
+    "question": "What was the name of the person who served as Deputy Prime Minister from 1959 to 1968?",
+    "ground_truth": "Toh served as Deputy Prime Minister from 1959 to 1968, holding other key cabinet positions including Minister for Science and Technology between 1968 and 1975 and Minister for Health from 1975 to 1981.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Toh_Chin_Chye"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 95,
+    "question": "What was Toh's political career?",
+    "ground_truth": "Toh began his professional career as an academic and was appointed reader in physiology at the University of Singapore (now the National University of Singapore) from 1958 to 1964.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Toh_Chin_Chye"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 96,
+    "question": "Who was the first Prime Minister of Singapore?",
+    "ground_truth": "After the PAP' electoral victory, the party' CEC voted on whether the Secretary General, Lee, or the party' Treasurer, Ong Eng Guan, who had served as Mayor of the City Council from 1957 to 1959, should become the first Prime Minister.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Toh_Chin_Chye"
+    ],
+    "question_type": "other"
+  },
+  {
+    "question_id": 97,
+    "question": "What is the name of the organization that governs all English language competitive university debating and public speaking in Canada?",
+    "ground_truth": "The Canadian University Society for Intercollegiate Debate (CUSID generally) is the national organization which governs all English language competitive university debating and public speaking in Canada.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 98,
+    "question": "What is the name of the first online student debating forum in the world?",
+    "ground_truth": "Until the late 2000s, those communications have been primarily through their online forum, CUSIDnet, first set up in 1994, as the first online student debating forum in the world.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate"
+    ],
+    "question_type": "factual"
+  },
+  {
+    "question_id": 99,
+    "question": "What is the name of the championship tournament that CUSID sanctioned in 2020?",
+    "ground_truth": "In 2020 CUSID voted to end the long standing tradition to not allow hybrid teams (teams representing two different institutions) at Canadian Parliamentary Nationals, the Central Canadian Debating Championship, the Atlantic Canadian Debating Championship and the Western Canadian Debating Championship.",
+    "source_urls": [
+      "https://en.wikipedia.org/wiki/Canadian_University_Society_for_Intercollegiate_Debate"
+    ],
+    "question_type": "factual"
+  }
+]
