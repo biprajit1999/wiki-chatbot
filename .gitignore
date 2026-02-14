@@ -1,0 +1,32 @@
+__pycache__
+logs
+rag_artifacts_bundle
+rag_env/
+# All Virtual environments
+venv/
+venv311/
+.env/
+.envrc
+logs
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.tar
+VisualStudio/
+
+.env

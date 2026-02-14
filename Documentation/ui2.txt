@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Wiki RAG Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        /* Body and overall layout */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+            padding: 40px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+            margin-bottom: 25px;
+            font-size: 28px;
+        }
+
+        /* Input area */
+        textarea {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border: 2px solid #cbd5e1;
+            border-radius: 12px;
+            resize: vertical;
+            transition: border 0.3s;
+        }
+
+        textarea:focus {
+            border-color: #2563eb;
+            outline: none;
+            box-shadow: 0 0 8px rgba(37, 99, 235, 0.2);
+        }
+
+        button {
+            padding: 12px 25px;
+            margin-top: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            background: linear-gradient(90deg, #2563eb, #3b82f6);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            transition: background 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            transform: scale(1.05);
+        }
+
+        /* Result cards */
+        .card {
+            background: white;
+            padding: 25px 20px;
+            margin-top: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 6px 15px rgba(0,0,0,0.08);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0px 10px 20px rgba(0,0,0,0.12);
+        }
+
+        /* Answer styling */
+        .metric {
+            font-weight: 600;
+            margin-top: 12px;
+        }
+
+        .confidence {
+            color: #1e40af;
+        }
+
+        .fallback {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .url {
+            font-size: 14px;
+            margin-top: 6px;
+        }
+
+        .url a {
+            color: #2563eb;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        .url a:hover {
+            text-decoration: underline;
+        }
+
+        .loading {
+            font-style: italic;
+            color: #555;
+        }
+
+    </style>
+</head>
+<body>
+
+<h2>🔍 Wiki RAG Chatbot</h2>
+
+<textarea id="questionInput" rows="4" placeholder="Ask a question from the indexed Wikipedia knowledge base..."></textarea>
+<br>
+<button onclick="submitQuery()">Ask</button>
+
+<div id="resultArea"></div>
+
+<script>
+async function submitQuery() {
+    const question = document.getElementById("questionInput").value.trim();
+    const resultArea = document.getElementById("resultArea");
+
+    if (!question) {
+        alert("Please enter a question.");
+        return;
+    }
+
+    resultArea.innerHTML = "<div class='card loading'>Generating answer...</div>";
+
+    try {
+        const response = await fetch("/api/query", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ question })
+        });
+
+        const data = await response.json();
+
+        if (!data.success) {
+            resultArea.innerHTML = "<div class='card fallback'>Error processing request.</div>";
+            return;
+        }
+
+        let answerClass = data.confidence === 0 ? "fallback" : "";
+
+        let html = `
+        <div class="card">
+            <h3>Answer</h3>
+            <p class="${answerClass}">${data.answer}</p>
+            <div class="metric confidence">
+                Average Confidence Score: ${data.confidence.toFixed(4)}
+            </div>
+            <div class="metric">
+                Response Time: ${data.time}s
+            </div>
+        </div>
+        `;
+
+        if (data.source_urls.length > 0) {
+            html += `
+            <div class="card">
+                <h3>Ground Truth Source URLs</h3>
+            `;
+            data.source_urls.forEach(url => {
+                html += `
+                    <div class="url">
+                        <a href="${url}" target="_blank">${url}</a>
+                    </div>
+                `;
+            });
+            html += "</div>";
+        }
+
+        resultArea.innerHTML = html;
+
+    } catch (error) {
+        resultArea.innerHTML = "<div class='card fallback'>Server connection failed.</div>";
+    }
+}
+</script>
+
+</body>
+</html>
